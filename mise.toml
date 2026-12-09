@@ -1,7 +1,7 @@
 # Toolchain for local work and CI (jdx/mise-action). `mise install` is the only setup step.
 [tools]
 go = "1.27.4"
-task = "3.54.0"
+task = "3.55.0"
 golangci-lint = "2.15.0"
 actionlint = "1.7.12"
 gitleaks = "8.30.1"
