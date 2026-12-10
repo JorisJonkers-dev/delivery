@@ -205,7 +205,7 @@ jobs:
       contents: read
       packages: write
       id-token: write
-    uses: JorisJonkers-dev/github-workflows/.github/workflows/publish-fragment.yml@44af6285162c11ae9e9ed0cba70ad1507886b347 # v0.51.2
+    uses: JorisJonkers-dev/github-workflows/.github/workflows/publish-fragment.yml@v1
     with:
       project-file: deploy/delivery.project.yml
       version: ${{ needs.release-please.outputs.tag_name }}
