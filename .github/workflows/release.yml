@@ -163,7 +163,7 @@ jobs:
       contents: read
       packages: write
       id-token: write
-    uses: JorisJonkers-dev/github-workflows/.github/workflows/publish-fragment.yml@v1
+    uses: JorisJonkers-dev/github-workflows/.github/workflows/publish-fragment.yml@v1.1.0
     with:
       project-file: deploy/delivery.project.yml
       version: ${{ needs.release-please.outputs.tag_name }}
