@@ -24,7 +24,3 @@ permissions:
 jobs:
   repository-hygiene:
     uses: JorisJonkers-dev/github-workflows/.github/workflows/repository-hygiene-guard.yml@v1
-    with:
-      package-proxy-guard: enforce
-    secrets:
-      PACKAGES_PROXY_TOKEN: ${{ secrets.PACKAGES_PROXY_TOKEN }}
