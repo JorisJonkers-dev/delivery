@@ -124,6 +124,7 @@ func TestAnOffClusterPlanItCannotCarryOutKeepsTheLocalGenerationAndFails(t *test
 
 func TestAScheduledRunCopiesOffClusterAndKeepsTheNewestRetainThere(t *testing.T) {
 	endpoint := garagetest.Start(t)
+	//nolint:staticcheck // offcluster parses an X25519 recipient, the kind the estate's backups use
 	recipient, err := age.GenerateX25519Identity()
 	if err != nil {
 		t.Fatal(err)
