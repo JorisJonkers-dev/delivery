@@ -24,6 +24,7 @@ import (
 // identity is the private half of a recipient a test encrypts to; only a restore holds one.
 func identity(t *testing.T) *age.X25519Identity {
 	t.Helper()
+	//nolint:staticcheck // the estate's backups are encrypted to an X25519 recipient
 	id, err := age.GenerateX25519Identity()
 	if err != nil {
 		t.Fatal(err)
