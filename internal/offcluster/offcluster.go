@@ -71,6 +71,7 @@ func ReadSettings(getenv func(string) string) (Settings, error) {
 	if err != nil || (endpoint.Scheme != "https" && endpoint.Scheme != "http") || endpoint.Host == "" {
 		return Settings{}, fmt.Errorf("AWS_ENDPOINT_URL %q is not an http(s) URL", getenv("AWS_ENDPOINT_URL"))
 	}
+	//nolint:staticcheck // the estate's backups are encrypted to an X25519 recipient
 	recipient, err := age.ParseX25519Recipient(getenv("BACKUP_OFF_CLUSTER_RECIPIENT"))
 	if err != nil {
 		return Settings{}, fmt.Errorf("BACKUP_OFF_CLUSTER_RECIPIENT is not an age public key: %w", err)
