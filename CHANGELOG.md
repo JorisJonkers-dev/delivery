@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.17.3](https://github.com/JorisJonkers-dev/delivery/compare/v0.17.2...v0.17.3) (2026-12-31)
+
+
+### Bug Fixes
+
+* **ci:** cancel superseded runs and skip label events ([#137](https://github.com/JorisJonkers-dev/delivery/issues/137)) ([7192161](https://github.com/JorisJonkers-dev/delivery/commit/7192161682b0453f6cfe035dd5f7bedcc7daec02))
+* **deps:** update minor and patch dependencies ([#144](https://github.com/JorisJonkers-dev/delivery/issues/144)) ([3e06f2f](https://github.com/JorisJonkers-dev/delivery/commit/3e06f2fe6efcc3e0ba9bbf1f1030e847f642f88a))
+* **deps:** update minor and patch dependencies ([#160](https://github.com/JorisJonkers-dev/delivery/issues/160)) ([dee311c](https://github.com/JorisJonkers-dev/delivery/commit/dee311c01334e5e72e318d06b6beb38a140ea8dc))
+* **deps:** update module modernc.org/sqlite to v1.62.0 ([#140](https://github.com/JorisJonkers-dev/delivery/issues/140)) ([50e9a91](https://github.com/JorisJonkers-dev/delivery/commit/50e9a916a18d6a4e021df8bfe113490f4271f883))
+
 ## [0.17.2](https://github.com/JorisJonkers-dev/delivery/compare/v0.17.1...v0.17.2) (2026-11-13)
 
 
